@@ -22,9 +22,9 @@
       "description": "Multi-model code and design review from inside the session, for Claude Code and Grok; needs mesh-exec and session-relay, which Claude Code installs with it"
     },
     {
-      "name": "claude-md",
-      "source": { "source": "url", "url": "https://github.com/zinin/claude-md.git" },
-      "description": "Write and refactor CLAUDE.md files: size budgets, the three-tier layout, paths: frontmatter, a quality checklist"
+      "name": "agents-md",
+      "source": { "source": "url", "url": "https://github.com/zinin/agents-md.git" },
+      "description": "Write and refactor AGENTS.md instructions that work across coding agents: a short core, a rules table, migration from CLAUDE.md"
     },
     {
       "name": "build-forge",
@@ -51,5 +51,6 @@
       "source": { "source": "url", "url": "https://github.com/zinin/codex-base-review.git" },
       "description": "Codex-style PR review against the branch this one was cut from"
     }
-  ]
+  ],
+  "renames": { "claude-md": "agents-md" }
 }
