@@ -76,7 +76,8 @@ The catalog was `zinin/claude-plugins`; GitHub redirects that address, so an exi
 ## Moving from claude-md to agents-md
 
 claude-md is now agents-md: Claude Code reserves names that start with `claude-`. In Claude Code
-(Grok follows):
+(Grok follows; without Claude Code run `grok plugin marketplace update`,
+`grok plugin install agents-md --trust` and `grok plugin uninstall claude-md --confirm`):
 
 ```
 claude plugin marketplace update zinin
