@@ -50,6 +50,11 @@
       "name": "codex-base-review",
       "source": { "source": "url", "url": "https://github.com/zinin/codex-base-review.git" },
       "description": "Codex-style PR review against the branch this one was cut from"
+    },
+    {
+      "name": "atlctl",
+      "source": { "source": "url", "url": "https://github.com/zinin/atlctl.git" },
+      "description": "Multi-instance CLI and skills for Jira and Confluence Data Center without MCP"
     }
   ],
   "renames": { "claude-md": "agents-md-writer" }

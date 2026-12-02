@@ -23,6 +23,7 @@ Agent plugins by [zinin](https://github.com/zinin) for Claude Code, Grok and Cod
 | [prd-flow](https://github.com/zinin/prd-flow) | Idea to PRD to tasks |
 | [herdr-review](https://github.com/zinin/herdr-review) | Multi-agent code review inside herdr |
 | [codex-base-review](https://github.com/zinin/codex-base-review) | Codex-style review against the base branch |
+| [atlctl](https://github.com/zinin/atlctl) | Multi-instance CLI and skills for Jira and Confluence Data Center without MCP |
 
 ## Where each plugin works
 
@@ -37,6 +38,7 @@ Agent plugins by [zinin](https://github.com/zinin) for Claude Code, Grok and Cod
 | prd-flow | ✓ | ✓ | ✓ — the interview starts (`codex exec` stops at its first question) |
 | herdr-review | ✓ | ✓ | ✓ (see its README) |
 | codex-base-review | ✓ | ✓ | ✓ |
+| atlctl | ✓ | ✓ | ✓ (with `atlctl` binary on `PATH` and network access to your Jira/Confluence instances) |
 
 ## Moving from the claude-* plugins
 
