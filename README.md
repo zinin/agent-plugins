@@ -19,7 +19,7 @@ Agent plugins by [zinin](https://github.com/zinin) for Claude Code, Grok and Cod
 | [mesh-review](https://github.com/zinin/mesh-review) | Multi-model code and design review from inside the session; Claude Code installs mesh-exec and session-relay with it |
 | [agents-md-writer](https://github.com/zinin/agents-md-writer) | Write and refactor AGENTS.md instructions; move CLAUDE.md to it |
 | [build-forge](https://github.com/zinin/build-forge) | Build/test/lint delegation and JVM/Android dependency updates |
-| [atlassian-scout](https://github.com/zinin/atlassian-scout) | Jira and Confluence analysis, bug and feature investigation in code |
+| [atlassian-scout](https://github.com/zinin/atlassian-scout) | Jira and Confluence Data Center analysis, bug and feature investigation in code (requires `atlctl`) |
 | [prd-flow](https://github.com/zinin/prd-flow) | Idea to PRD to tasks |
 | [herdr-review](https://github.com/zinin/herdr-review) | Multi-agent code review inside herdr |
 | [codex-base-review](https://github.com/zinin/codex-base-review) | Codex-style review against the base branch |
@@ -34,7 +34,7 @@ Agent plugins by [zinin](https://github.com/zinin) for Claude Code, Grok and Cod
 | mesh-review | ✓ | ✓ | not supported — dispatches plugin agents |
 | agents-md-writer | ✓ | ✓ | ✓ |
 | build-forge | ✓ | ✓ | deps-update and the updaters: ✓ in a trusted folder or with `-s workspace-write`, with network on (`-c sandbox_workspace_write.network_access=true`); build needs the build-runner agent |
-| atlassian-scout | ✓ | ✓ | ✓ with `[mcp_servers.mcp-atlassian]` in Codex's `config.toml` |
+| atlassian-scout | ✓ (requires `atlctl@zinin`) | ✓ (requires `atlctl`) | ✓ (requires `atlctl@zinin`, `atlctl` binary on `PATH` and network access to your Jira/Confluence instances) |
 | prd-flow | ✓ | ✓ | ✓ — the interview starts (`codex exec` stops at its first question) |
 | herdr-review | ✓ | ✓ | ✓ (see its README) |
 | codex-base-review | ✓ | ✓ | ✓ |
@@ -106,7 +106,6 @@ What does not work in Codex yet is tracked for a separate change:
 - Inside Codex's sandbox `$$` is always 2, so every mesh-exec run directory gets the same `-2-`
   suffix; two runs of one task in the same second would share a directory.
 - Codex does not substitute `${CLAUDE_PLUGIN_ROOT}` or `${CLAUDE_SKILL_DIR}` in skill text: the
-  model has to find the plugin's path itself (it did for build-forge's helpers; atlassian-scout's
-  attachment download was not exercised).
+  model has to find the plugin's path itself (it did for build-forge's helpers).
 - build-forge's Google Maven helper reports a network failure as "Group not found" — what Codex's
   default sandbox, which has no network, produces.
